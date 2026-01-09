@@ -1,0 +1,21 @@
+{
+  "data_directory": "data",
+  "cve_index_file": "data/cve_index.json",
+  "capec_file": "data/capec_list.xml",
+  "output_directory": "output",
+  "log_level": "INFO",
+  "skip_components": [
+    "setuptools",
+    "wheel", 
+    "distutils",
+    "pkg_resources"
+  ],
+  "scoring": {
+    "cve_weight": 0.4,
+    "cwe_weight": 0.3,
+    "capec_weight": 0.3,
+    "saturation_k": 0.6
+  }
+}
+
+
